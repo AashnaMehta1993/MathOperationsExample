@@ -1,0 +1,12 @@
+using System;
+
+class MathOperations
+{
+    // Method that multiplies the first number by 2 and displays the second number
+    public void PerformOperation(int firstNumber, int secondNumber)
+    {
+        int result = firstNumber * 2;   // Multiply first number by 2
+        Console.WriteLine(result);      // Display the result
+        Console.WriteLine(secondNumber); // Display the second number
+    }
+}
